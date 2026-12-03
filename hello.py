@@ -1,7 +1,6 @@
-name = "Sepideh"
+
 
 print("Hello GitHub!")
-print("My name is", name)
+print("My name is sepideh")
 print("I am learning Artificial Intelligence.")
-age = 24
-print("I am", age, "years old.")
+print("I am 24 years old.")
