@@ -1,32 +1,26 @@
-# Agricultural Pest Information System
+# AI Learning Journey 🚀
 
-## About the Project
-This is a beginner-level Python project developed to practice basic programming concepts.
+Welcome to my Artificial Intelligence learning journey!
 
-The program provides information about different agricultural pests and their effects on crops.
+This repository contains my practical exercises, Python implementations, and experiments while learning Artificial Intelligence.
 
-## Project Features
-- Display a list of agricultural pests.
-- Search for pest information by name.
-- Show a short description of each pest.
-- Display the total number of pests.
-- Handle invalid pest names.
+## Topics
+- Python Programming
+- NumPy
+- OpenCV
+- Machine Learning
+- Deep Learning
+- Computer Vision
 
-## Technologies Used
-- Python
-- Dictionary
-- Conditional Statements
-- For Loops
-- User Input and Output
+## Goals
+- Strengthen Python programming skills.
+- Understand fundamental AI concepts.
+- Implement practical machine learning projects.
+- Explore deep learning applications in computer vision.
 
-## How to Run
-1. Install Python.
-2. Open the project folder.
-3. Run the following command:
-
-python hello.py
-## Project Purpose
-The purpose of this project is to improve Python programming skills and build a foundation for future projects in Artificial Intelligence and Computer Vision.
+## Current Focus
+Agricultural Pest Detection and Classification using RGB Images.
 
 ## Author
-M.Sc. Artificial Intelligence Student
+Sepideh Ghobadi  
+M.Sc. Student in Artificial Intelligence
