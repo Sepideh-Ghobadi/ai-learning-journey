@@ -1,8 +1,9 @@
+# Agricultural Pest Information System
+
 print("======================================")
 print("     AGRICULTURAL PEST INFORMATION")
 print("======================================")
 
-# Information about agricultural pests
 pests = {
     "Aphid": "Damages leaves and plant stems.",
     "Whitefly": "Feeds on plant sap.",
@@ -10,25 +11,21 @@ pests = {
     "Locust": "Feeds on agricultural plants."
 }
 
-# Display available pests
 print("\nAvailable pests:")
 
 for pest in pests:
     print("-", pest)
 
-# Get pest name from the user
-selected_pest = input("\nEnter a pest name: ").strip()
+selected_pest = input("\nEnter a pest name: ").strip().title()
 
-# Check pest information
 if selected_pest in pests:
-
     print("\nPest Name:", selected_pest)
     print("Description:", pests[selected_pest])
-
 else:
-
     print("\nSorry! Pest not found.")
 
-# End of program
+# Display the total number of pests
+print("\nTotal number of pests:", len(pests))
+
 print("\nThank you for using this program!")
 print("======================================")
